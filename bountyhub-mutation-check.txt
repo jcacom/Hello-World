@@ -1,0 +1,3 @@
+GitHub mutation sanity check for BountyHub automation.
+
+Created by the jcacom account to verify fork, push, and pull request workflow.
